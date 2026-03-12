@@ -1,5 +1,5 @@
 
-# Pathfinding Pro
+# Pathfinding 
 
 Pathfinding Pro is an interactive pathfinding algorithm visualizer built with **Pygame**. It allows users to simulate and compare different search algorithms in real-time using a dynamic grid interface.
 
@@ -91,4 +91,5 @@ This project is ideal for:
 * Visualizing search behavior
 * Comparing heuristic performance
 * Demonstrating AI search techniques
+
 
